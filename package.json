@@ -15,5 +15,9 @@
   "bugs": {
     "url": "https://github.com/rohazaamiri/clod/issues"
   },
-  "homepage": "https://github.com/rohazaamiri/clod#readme"
+  "homepage": "https://github.com/rohazaamiri/clod#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.12",
+    "tailwindcss": "^4.1.12"
+  }
 }
